@@ -1,0 +1,351 @@
+NAMA PELANGGAN,ID PELANGGAN,JUMLAH CHAT,JUMLAH TRANSAKSI,JUMLAH BELI BARANG,TOTAL NILAI TRANSAKSI,Cluster,Segmen Pelanggan
+MOYA,P001,10,17,9,1960000,0,Pelanggan Potensial
+JULIA ,P002,16,0,0,0,1,Pelanggan Pasif
+ERIYA,P003,3,11,6,1255000,0,Pelanggan Potensial
+LILIS,P004,44,28,18,3255000,2,Pelanggan Loyalitas
+NEISYA,P005,8,13,9,1515000,0,Pelanggan Potensial
+SUPIATUN,P006,6,10,5,1150000,0,Pelanggan Potensial
+NELLY,P007,10,15,8,1710000,0,Pelanggan Potensial
+SURYA,P008,7,19,8,2215000,0,Pelanggan Potensial
+DEVI,P009,37,37,24,4300000,2,Pelanggan Loyalitas
+MHH,P010,17,0,0,0,1,Pelanggan Pasif
+ELSHANUM,P011,20,0,0,0,1,Pelanggan Pasif
+RUTT,P012,22,0,0,0,1,Pelanggan Pasif
+MARIAN,P013,10,13,7,1525000,0,Pelanggan Potensial
+MIDA,P014,46,39,22,4515000,2,Pelanggan Loyalitas
+LILI,P015,19,0,0,0,1,Pelanggan Pasif
+ANNAWATI ,P016,30,0,0,0,1,Pelanggan Pasif
+HOME FASHIN,P017,6,10,5,1165000,0,Pelanggan Potensial
+IFHA,P018,10,12,6,1380000,0,Pelanggan Potensial
+LUISE,P019,8,14,8,1610000,0,Pelanggan Potensial
+PITTASARI,P020,9,12,8,1375000,0,Pelanggan Potensial
+FLORA,P021,39,37,26,4285000,2,Pelanggan Loyalitas
+YULL,P022,21,0,0,0,1,Pelanggan Pasif
+VICTORY,P023,7,14,9,1615000,0,Pelanggan Potensial
+FELICIA,P024,31,30,21,3465000,2,Pelanggan Loyalitas
+NELLY,P025,19,0,0,0,1,Pelanggan Pasif
+ABINAYA,P026,21,0,0,0,1,Pelanggan Pasif
+PAULIN,P027,42,33,25,3820000,2,Pelanggan Loyalitas
+PANGGILAKU,P028,15,0,0,0,1,Pelanggan Pasif
+NURMALA,P029,42,34,17,3925000,2,Pelanggan Loyalitas
+GWENCY,P030,8,11,5,1305000,0,Pelanggan Potensial
+WANNA,P031,7,15,8,1730000,0,Pelanggan Potensial
+NUANSA,P032,15,0,0,0,1,Pelanggan Pasif
+PRISKA,P033,33,31,21,3610000,2,Pelanggan Loyalitas
+BY MAMICEU,P034,17,0,0,0,1,Pelanggan Pasif
+NAMBORU,P035,21,0,0,0,1,Pelanggan Pasif
+MOMY DAREN,P036,10,15,8,1735000,0,Pelanggan Potensial
+MONISA,P037,37,33,23,3820000,2,Pelanggan Loyalitas
+BELLEZA,P038,7,12,8,1385000,0,Pelanggan Potensial
+KENNY KITTY,P039,6,13,9,1490000,0,Pelanggan Potensial
+KRISTINA,P040,14,0,0,0,1,Pelanggan Pasif
+TESSA,P041,17,0,0,0,1,Pelanggan Pasif
+NIRSA YULIANTI,P042,11,15,9,1740000,0,Pelanggan Potensial
+NONA,P043,42,37,24,4260000,2,Pelanggan Loyalitas
+DANIA ,P044,26,0,0,0,1,Pelanggan Pasif
+SELLLY,P045,21,0,0,0,1,Pelanggan Pasif
+TOKOLAW,P046,12,0,0,0,1,Pelanggan Pasif
+ERINI,P047,25,0,0,0,1,Pelanggan Pasif
+WONNY,P048,35,36,22,4145000,2,Pelanggan Loyalitas
+AQUARIUS,P049,42,33,17,3860000,2,Pelanggan Loyalitas
+YUMA,P050,22,0,0,0,1,Pelanggan Pasif
+HASANA,P051,46,35,20,4075000,2,Pelanggan Loyalitas
+ITSMEE,P052,12,12,7,1385000,0,Pelanggan Potensial
+BLAA/SARNITA,P053,8,15,8,1760000,0,Pelanggan Potensial
+CHANDRA,P054,41,28,16,3245000,2,Pelanggan Loyalitas
+NURUL,P055,10,13,7,1500000,0,Pelanggan Potensial
+DEWI WIRA,P056,51,35,22,4075000,2,Pelanggan Loyalitas
+MOCI,P057,10,13,8,1520000,0,Pelanggan Potensial
+NITA,P058,23,0,0,0,1,Pelanggan Pasif
+JUNI,P059,48,36,18,4155000,2,Pelanggan Loyalitas
+ANNAWATI ,P060,17,0,0,0,1,Pelanggan Pasif
+UMAIZA,P061,9,13,8,1495000,0,Pelanggan Potensial
+ERTIEKHA,P062,10,16,8,1840000,0,Pelanggan Potensial
+RINA SIAHAAN,P063,22,0,0,0,1,Pelanggan Pasif
+UTYY,P064,23,0,0,0,1,Pelanggan Pasif
+RISKA,P065,17,0,0,0,1,Pelanggan Pasif
+MUAA,P066,46,37,22,4255000,2,Pelanggan Loyalitas
+NURUL AINI,P067,43,36,21,4170000,2,Pelanggan Loyalitas
+THINA,P068,13,0,0,0,1,Pelanggan Pasif
+MDD,P069,7,14,8,1620000,0,Pelanggan Potensial
+MARIA,P070,23,0,0,0,1,Pelanggan Pasif
+ARCHIVEBY,P071,20,0,0,0,1,Pelanggan Pasif
+SEMBIRING,P072,34,39,26,4560000,2,Pelanggan Loyalitas
+NAYY,P073,40,37,17,4300000,2,Pelanggan Loyalitas
+CINTA/MOM,P074,21,0,0,0,1,Pelanggan Pasif
+MOSARELLA,P075,3,16,9,1850000,0,Pelanggan Potensial
+VITA,P076,8,15,8,1735000,0,Pelanggan Potensial
+ELVANO,P077,22,0,0,0,1,Pelanggan Pasif
+AYANGG,P078,11,14,8,1645000,0,Pelanggan Potensial
+ARAMSA,P079,24,0,0,0,1,Pelanggan Pasif
+ZII,P080,11,16,8,1850000,0,Pelanggan Potensial
+RINA NUR,P081,32,35,20,4025000,2,Pelanggan Loyalitas
+GADIZ,P082,20,0,0,0,1,Pelanggan Pasif
+RHIAH,P083,22,0,0,0,1,Pelanggan Pasif
+INDAH NUR,P084,22,0,0,0,1,Pelanggan Pasif
+MOMIMA,P085,19,0,0,0,1,Pelanggan Pasif
+LELLY,P086,13,17,8,1980000,0,Pelanggan Potensial
+MINDO,P087,46,28,16,3205000,2,Pelanggan Loyalitas
+MITHA,P088,25,0,0,0,1,Pelanggan Pasif
+HERMI,P089,13,16,8,1855000,0,Pelanggan Potensial
+GALLUH,P090,4,8,6,930000,0,Pelanggan Potensial
+SARTIKA,P091,35,38,19,4425000,2,Pelanggan Loyalitas
+ELSHANUM,P092,33,39,25,4540000,2,Pelanggan Loyalitas
+SILBIA,P093,8,14,6,1630000,0,Pelanggan Potensial
+HENDRI,P094,39,36,21,4190000,2,Pelanggan Loyalitas
+ESTERR,P095,12,15,10,1715000,0,Pelanggan Potensial
+ELVIN,P096,42,36,23,4155000,2,Pelanggan Loyalitas
+NASARI,P097,27,0,0,0,1,Pelanggan Pasif
+YESSI,P098,21,0,0,0,1,Pelanggan Pasif
+PRODU,P099,35,39,22,4550000,2,Pelanggan Loyalitas
+RAISA,P100,6,11,6,1240000,0,Pelanggan Potensial
+ROST GULO,P101,3,15,9,1745000,0,Pelanggan Potensial
+HUSNA,P102,9,15,8,1765000,0,Pelanggan Potensial
+DHEE,P103,48,30,19,3455000,2,Pelanggan Loyalitas
+WINDA NAINGGOLAN,P104,7,10,5,1150000,0,Pelanggan Potensial
+RINNY,P105,7,9,7,1030000,0,Pelanggan Potensial
+LOLLAPUP,P106,53,35,26,4050000,2,Pelanggan Loyalitas
+MEVA,P107,39,36,18,4200000,2,Pelanggan Loyalitas
+YULY,P108,12,10,6,1175000,0,Pelanggan Potensial
+FENNY,P109,19,0,0,0,1,Pelanggan Pasif
+EVLIN,P110,19,0,0,0,1,Pelanggan Pasif
+LISNA,P111,8,13,8,1520000,0,Pelanggan Potensial
+SANTI FRANSISKA,P112,45,41,24,4760000,2,Pelanggan Loyalitas
+YUNYUN,P113,14,16,10,1825000,0,Pelanggan Potensial
+PINTALIT,P114,45,34,22,3965000,2,Pelanggan Loyalitas
+WIDYA RESTIANI,P115,26,0,0,0,1,Pelanggan Pasif
+VITRY,P116,4,12,10,1405000,0,Pelanggan Potensial
+INDRI WANDHANI,P117,27,0,0,0,1,Pelanggan Pasif
+GRECIA WIDYA,P118,35,34,22,3945000,2,Pelanggan Loyalitas
+GRACE,P119,18,0,0,0,1,Pelanggan Pasif
+MAYESTI,P120,22,0,0,0,1,Pelanggan Pasif
+MIWAW,P121,33,33,22,3815000,2,Pelanggan Loyalitas
+GHAZI ARKHANZA,P122,6,14,9,1615000,0,Pelanggan Potensial
+CICI PURBA,P123,8,16,9,1820000,0,Pelanggan Potensial
+DAPOER,P124,36,39,22,4490000,2,Pelanggan Loyalitas
+NINGSIH,P125,6,13,7,1500000,0,Pelanggan Potensial
+TRISTI,P126,7,15,7,1770000,0,Pelanggan Potensial
+CINTA ALLAH,P127,9,13,7,1500000,0,Pelanggan Potensial
+CAVALIN,P128,6,11,7,1240000,0,Pelanggan Potensial
+CHOCOCIP,P129,10,20,10,2330000,0,Pelanggan Potensial
+RACHEL,P130,19,0,0,0,1,Pelanggan Pasif
+APRILIANA,P131,9,13,8,1515000,0,Pelanggan Potensial
+HENSIEN,P132,15,20,11,2325000,0,Pelanggan Potensial
+LOLIPOP,P133,11,14,6,1625000,0,Pelanggan Potensial
+CECILIA,P134,42,36,20,4155000,2,Pelanggan Loyalitas
+SISCA,P135,8,13,7,1515000,0,Pelanggan Potensial
+TOKOSRI,P136,6,16,10,1865000,0,Pelanggan Potensial
+TETTY,P137,26,0,0,0,1,Pelanggan Pasif
+JULIANA,P138,25,0,0,0,1,Pelanggan Pasif
+JANNAHNI/MIFTAHUL,P139,46,33,18,3775000,2,Pelanggan Loyalitas
+RADITYA,P140,3,13,8,1490000,0,Pelanggan Potensial
+LISBETH,P141,33,32,22,3670000,2,Pelanggan Loyalitas
+DEBORA,P142,17,0,0,0,1,Pelanggan Pasif
+NYOO,P143,6,15,8,1735000,0,Pelanggan Potensial
+MELATI,P144,24,0,0,0,1,Pelanggan Pasif
+MANK SRIX,P145,5,12,7,1390000,0,Pelanggan Potensial
+SYAUQI,P146,24,0,0,0,1,Pelanggan Pasif
+ABINAYA,P147,33,37,24,4300000,2,Pelanggan Loyalitas
+KASIH,P148,24,0,0,0,1,Pelanggan Pasif
+ULVANIA,P149,6,12,9,1375000,0,Pelanggan Potensial
+INDAHH,P150,43,31,22,3585000,2,Pelanggan Loyalitas
+BIEMODEL,P151,10,17,8,1965000,0,Pelanggan Potensial
+AISYAH,P152,36,31,18,3590000,2,Pelanggan Loyalitas
+ANAA,P153,14,0,0,0,1,Pelanggan Pasif
+TYYY,P154,25,0,0,0,1,Pelanggan Pasif
+SHINTA,P155,20,0,0,0,1,Pelanggan Pasif
+BERLIAN SIMATUPANG,P156,49,34,20,3915000,2,Pelanggan Loyalitas
+OLLAKK,P157,40,29,21,3335000,2,Pelanggan Loyalitas
+SISKA PEBRIANI,P158,39,40,24,4640000,2,Pelanggan Loyalitas
+MAMA VARO,P159,9,16,8,1835000,0,Pelanggan Potensial
+MELIN,P160,38,34,19,3930000,2,Pelanggan Loyalitas
+SHENON,P161,26,0,0,0,1,Pelanggan Pasif
+VIO,P162,33,38,21,4405000,2,Pelanggan Loyalitas
+SRYY,P163,22,0,0,0,1,Pelanggan Pasif
+IRHA SUBHAN,P164,18,0,0,0,1,Pelanggan Pasif
+EVA,P165,41,27,20,3125000,2,Pelanggan Loyalitas
+RUSWANTO,P166,35,37,18,4305000,2,Pelanggan Loyalitas
+WINA,P167,20,0,0,0,1,Pelanggan Pasif
+DEWANTI,P168,41,30,22,3445000,2,Pelanggan Loyalitas
+IDAIDA/SISKA,P169,4,14,9,1620000,0,Pelanggan Potensial
+AURORA,P170,8,17,9,1950000,0,Pelanggan Potensial
+BENADECTA,P171,37,34,23,3890000,2,Pelanggan Loyalitas
+NOVALITA,P172,45,41,28,4715000,2,Pelanggan Loyalitas
+ICHA/ABSTRAK,P173,20,0,0,0,1,Pelanggan Pasif
+VIRGO/YUNITA,P174,9,19,9,2195000,0,Pelanggan Potensial
+ALESHA,P175,22,0,0,0,1,Pelanggan Pasif
+SOFI,P176,26,0,0,0,1,Pelanggan Pasif
+YANIS,P177,20,0,0,0,1,Pelanggan Pasif
+ICHI/CHIKA,P178,42,33,23,3805000,2,Pelanggan Loyalitas
+SRI HARMADANI,P179,8,12,8,1420000,0,Pelanggan Potensial
+LESTARI,P180,54,36,18,4165000,2,Pelanggan Loyalitas
+HESTY,P181,8,16,9,1855000,0,Pelanggan Potensial
+LINDA,P182,10,18,8,2075000,0,Pelanggan Potensial
+MARVEL,P183,21,0,0,0,1,Pelanggan Pasif
+FHITRI,P184,51,35,18,4005000,2,Pelanggan Loyalitas
+WULANDARI,P185,38,39,23,4510000,2,Pelanggan Loyalitas
+MELIA,P186,4,16,7,1860000,0,Pelanggan Potensial
+RANII,P187,5,16,10,1850000,0,Pelanggan Potensial
+MARIANA,P188,41,29,20,3370000,2,Pelanggan Loyalitas
+CAPRICORN,P189,36,35,24,4030000,2,Pelanggan Loyalitas
+KRISTAL,P190,10,14,9,1645000,0,Pelanggan Potensial
+MELI TRI,P191,43,34,20,3955000,2,Pelanggan Loyalitas
+RESTIKA AYU,P192,27,0,0,0,1,Pelanggan Pasif
+DAHLIAN,P193,8,13,10,1510000,0,Pelanggan Potensial
+MISI,P194,10,15,9,1735000,0,Pelanggan Potensial
+RISKA WATI,P195,16,17,11,1970000,0,Pelanggan Potensial
+DEKNA,P196,21,0,0,0,1,Pelanggan Pasif
+APRI SITORUS,P197,5,16,7,1845000,0,Pelanggan Potensial
+MARLINA,P198,7,11,8,1265000,0,Pelanggan Potensial
+DESSY ANAMARIA,P199,11,17,7,1975000,0,Pelanggan Potensial
+SHUNFLOWER,P200,23,0,0,0,1,Pelanggan Pasif
+ELYN SIPAHUTAR,P201,7,13,7,1495000,0,Pelanggan Potensial
+TATI PURBA,P202,19,0,0,0,1,Pelanggan Pasif
+SUDIYANI,P203,42,32,22,3690000,2,Pelanggan Loyalitas
+SINDI,P204,38,43,27,4965000,2,Pelanggan Loyalitas
+ALICIA,P205,17,0,0,0,1,Pelanggan Pasif
+TOKOOCIL,P206,8,13,7,1510000,0,Pelanggan Potensial
+MUSLIMAH,P207,12,12,9,1380000,0,Pelanggan Potensial
+MAMI RIZKI,P208,52,35,20,4065000,2,Pelanggan Loyalitas
+SUSI,P209,6,21,10,2450000,0,Pelanggan Potensial
+DHESY,P210,27,0,0,0,1,Pelanggan Pasif
+NURULL,P211,11,18,10,2110000,0,Pelanggan Potensial
+MONISA,P212,26,0,0,0,1,Pelanggan Pasif
+KEKE,P213,25,0,0,0,1,Pelanggan Pasif
+RIBKHA,P214,15,14,11,1640000,0,Pelanggan Potensial
+KRISTIN ARITONANG,P215,7,16,9,1865000,0,Pelanggan Potensial
+ABCC,P216,20,0,0,0,1,Pelanggan Pasif
+SARAH,P217,4,15,7,1750000,0,Pelanggan Potensial
+IBUNYA RIANA,P218,8,12,7,1400000,0,Pelanggan Potensial
+DHEE,P219,16,0,0,0,1,Pelanggan Pasif
+ACAA,P220,29,0,0,0,1,Pelanggan Pasif
+EVELYN,P221,41,31,22,3555000,2,Pelanggan Loyalitas
+NHURULAINI,P222,11,14,6,1595000,0,Pelanggan Potensial
+KRISTI,P223,24,0,0,0,1,Pelanggan Pasif
+DEWII,P224,3,14,7,1630000,0,Pelanggan Potensial
+ALTHEA,P225,9,17,9,1975000,0,Pelanggan Potensial
+MEGA WATI,P226,6,11,6,1280000,0,Pelanggan Potensial
+MARLINDA,P227,23,0,0,0,1,Pelanggan Pasif
+NENG BITHA,P228,19,0,0,0,1,Pelanggan Pasif
+MEGA,P229,11,14,8,1625000,0,Pelanggan Potensial
+RATNA,P230,13,0,0,0,1,Pelanggan Pasif
+NURAINI,P231,34,28,19,3230000,2,Pelanggan Loyalitas
+PESTA,P232,9,12,6,1395000,0,Pelanggan Potensial
+MAMA MUDA,P233,17,0,0,0,1,Pelanggan Pasif
+RYNA SITUMORANG,P234,10,15,7,1735000,0,Pelanggan Potensial
+DEASY,P235,42,38,28,4355000,2,Pelanggan Loyalitas
+MEGI VONO,P236,18,0,0,0,1,Pelanggan Pasif
+ERISKA SITOHANG,P237,45,35,16,4065000,2,Pelanggan Loyalitas
+ACAA,P238,20,0,0,0,1,Pelanggan Pasif
+IMELL,P239,30,0,0,0,1,Pelanggan Pasif
+JANET,P240,42,43,27,4970000,2,Pelanggan Loyalitas
+IRMAWATY,P241,35,34,23,3925000,2,Pelanggan Loyalitas
+AFRIANTI,P242,7,14,9,1635000,0,Pelanggan Potensial
+AMANDA,P243,8,19,11,2180000,0,Pelanggan Potensial
+SINTA BELLA,P244,7,11,7,1295000,0,Pelanggan Potensial
+KECUP,P245,10,13,6,1510000,0,Pelanggan Potensial
+EDENIA,P246,6,15,7,1760000,0,Pelanggan Potensial
+RABIT,P247,8,18,11,2070000,0,Pelanggan Potensial
+NURUL PUTRI,P248,8,12,8,1380000,0,Pelanggan Potensial
+NIA ZULKARNAIM,P249,19,0,0,0,1,Pelanggan Pasif
+LISA DEWI,P250,9,13,7,1520000,0,Pelanggan Potensial
+DAWET,P251,48,32,23,3700000,2,Pelanggan Loyalitas
+TIAR SHOP,P252,9,16,9,1875000,0,Pelanggan Potensial
+MESLIATY,P253,36,34,23,3975000,2,Pelanggan Loyalitas
+UCIE,P254,47,32,18,3705000,2,Pelanggan Loyalitas
+ENI SIMAMORA,P255,41,44,25,5070000,2,Pelanggan Loyalitas
+FIRLANA GINTING,P256,53,36,21,4165000,2,Pelanggan Loyalitas
+TRI OKTAVIANASARI,P257,14,10,5,1155000,0,Pelanggan Potensial
+CINTAKU,P258,21,0,0,0,1,Pelanggan Pasif
+RINA NUR,P259,49,37,23,4255000,2,Pelanggan Loyalitas
+PUTRI NS,P260,42,33,21,3810000,2,Pelanggan Loyalitas
+SIPUDAN,P261,27,0,0,0,1,Pelanggan Pasif
+HARDIANTI,P262,40,34,19,3965000,2,Pelanggan Loyalitas
+SACHIKU,P263,16,0,0,0,1,Pelanggan Pasif
+RANII,P264,38,47,24,5415000,2,Pelanggan Loyalitas
+PASKA HAYATI,P265,8,14,8,1610000,0,Pelanggan Potensial
+JUNI SITUMEANG,P266,35,43,25,4995000,2,Pelanggan Loyalitas
+YUCY,P267,16,0,0,0,1,Pelanggan Pasif
+UMI SOLEHA,P268,30,0,0,0,1,Pelanggan Pasif
+ANIK,P269,9,12,7,1385000,0,Pelanggan Potensial
+SALSABILA,P270,14,0,0,0,1,Pelanggan Pasif
+RUCI SUDARTI,P271,45,37,23,4275000,2,Pelanggan Loyalitas
+ADIM,P272,42,39,22,4550000,2,Pelanggan Loyalitas
+ENI YULIANTI,P273,13,0,0,0,1,Pelanggan Pasif
+AYANGG,P274,17,0,0,0,1,Pelanggan Pasif
+CALISTA,P275,23,0,0,0,1,Pelanggan Pasif
+TUTIK,P276,12,17,8,1985000,0,Pelanggan Potensial
+SANTI,P277,13,14,8,1610000,0,Pelanggan Potensial
+TIA,P278,14,0,0,0,1,Pelanggan Pasif
+NUR PADIL AJH,P279,7,15,9,1705000,0,Pelanggan Potensial
+BELA SIAHAAN,P280,47,37,24,4270000,2,Pelanggan Loyalitas
+AZNII,P281,21,0,0,0,1,Pelanggan Pasif
+FITRI,P282,18,0,0,0,1,Pelanggan Pasif
+PUTRI WINASRSIH,P283,40,28,19,3270000,2,Pelanggan Loyalitas
+LIDIA HASUGIAN,P284,16,0,0,0,1,Pelanggan Pasif
+RIA KURNIA SARI,P285,11,12,5,1415000,0,Pelanggan Potensial
+RIKA APRILIANA,P286,19,0,0,0,1,Pelanggan Pasif
+REFFY,P287,19,0,0,0,1,Pelanggan Pasif
+NIA BELLA,P288,4,13,6,1485000,0,Pelanggan Potensial
+ASTRI INDIRA,P289,11,13,7,1495000,0,Pelanggan Potensial
+NOVA LESTARI,P290,40,30,21,3505000,2,Pelanggan Loyalitas
+DORCE,P291,7,13,8,1500000,0,Pelanggan Potensial
+ANTE/SUPINA,P292,25,0,0,0,1,Pelanggan Pasif
+MDD,P293,12,17,11,1975000,0,Pelanggan Potensial
+JENI,P294,9,16,9,1840000,0,Pelanggan Potensial
+ALISYA/ TIM EKSPRESS,P295,12,0,0,0,1,Pelanggan Pasif
+SHEANDRA,P296,24,0,0,0,1,Pelanggan Pasif
+HANNA,P297,15,12,8,1395000,0,Pelanggan Potensial
+ALYA,P298,9,15,8,1725000,0,Pelanggan Potensial
+SEBOTOL,P299,26,0,0,0,1,Pelanggan Pasif
+FEBRUARY,P300,11,15,6,1750000,0,Pelanggan Potensial
+LARAS SRI RHY,P301,44,33,16,3795000,2,Pelanggan Loyalitas
+RASNI RAFIKA,P302,2,13,9,1525000,0,Pelanggan Potensial
+MARTINI,P303,47,36,20,4225000,2,Pelanggan Loyalitas
+YUSI,P304,46,34,21,3925000,2,Pelanggan Loyalitas
+SUPRIYADI,P305,21,0,0,0,1,Pelanggan Pasif
+DEWI ASTRINI,P306,9,13,8,1485000,0,Pelanggan Potensial
+SAHRAN RITONGA,P307,37,39,24,4555000,2,Pelanggan Loyalitas
+AMELLL,P308,35,35,22,4065000,2,Pelanggan Loyalitas
+NOVANOVI,P309,44,35,22,4080000,2,Pelanggan Loyalitas
+ANEMA,P310,19,0,0,0,1,Pelanggan Pasif
+SRI,P311,46,30,18,3455000,2,Pelanggan Loyalitas
+EYAYA,P312,40,39,25,4510000,2,Pelanggan Loyalitas
+MARPAUNG,P313,17,0,0,0,1,Pelanggan Pasif
+BR SIMANGUNSONG,P314,38,33,21,3805000,2,Pelanggan Loyalitas
+MIRANDA,P315,11,15,8,1735000,0,Pelanggan Potensial
+TAURUSIN,P316,12,10,8,1160000,0,Pelanggan Potensial
+ELIKA,P317,19,0,0,0,1,Pelanggan Pasif
+PANGGIL AKU,P318,12,15,10,1755000,0,Pelanggan Potensial
+ALDA MONIKA,P319,28,0,0,0,1,Pelanggan Pasif
+INTAN PERMATA,P320,6,15,9,1750000,0,Pelanggan Potensial
+MEIKO,P321,19,0,0,0,1,Pelanggan Pasif
+BETTY,P322,36,41,22,4765000,2,Pelanggan Loyalitas
+ERNI DESYANA,P323,27,0,0,0,1,Pelanggan Pasif
+NI MADE JENI,P324,46,34,24,3880000,2,Pelanggan Loyalitas
+FUZII,P325,22,0,0,0,1,Pelanggan Pasif
+ATIYAH,P326,26,0,0,0,1,Pelanggan Pasif
+DEWI KARRENINA,P327,37,40,22,4615000,2,Pelanggan Loyalitas
+DECHA,P328,15,13,8,1505000,0,Pelanggan Potensial
+MEGI VONO,P329,39,35,21,4065000,2,Pelanggan Loyalitas
+VHYY,P330,17,0,0,0,1,Pelanggan Pasif
+TULUS PURBA,P331,7,19,9,2185000,0,Pelanggan Potensial
+PUTRI CAHYANI,P332,48,42,27,4900000,2,Pelanggan Loyalitas
+PUCAY,P333,30,28,16,3210000,2,Pelanggan Loyalitas
+MARKO,P334,7,14,7,1635000,0,Pelanggan Potensial
+RUBIN,P335,14,0,0,0,1,Pelanggan Pasif
+RAAA,P336,23,0,0,0,1,Pelanggan Pasif
+ANDESTHA,P337,19,0,0,0,1,Pelanggan Pasif
+YESINTHA ,P338,10,14,9,1625000,0,Pelanggan Potensial
+FILADELFIA,P339,25,0,0,0,1,Pelanggan Pasif
+SINTIA ASTIKA,P340,24,0,0,0,1,Pelanggan Pasif
+DWI ASTIKA,P341,41,38,23,4395000,2,Pelanggan Loyalitas
+FEBBYOLA,P342,10,10,7,1160000,0,Pelanggan Potensial
+APRILYANI LUMBAN,P343,11,10,7,1180000,0,Pelanggan Potensial
+HARIS CHRISTIAN,P344,26,0,0,0,1,Pelanggan Pasif
+MASTIKA,P345,10,14,9,1600000,0,Pelanggan Potensial
+SONYA,P346,7,14,7,1615000,0,Pelanggan Potensial
+CLARA DEWI,P347,21,0,0,0,1,Pelanggan Pasif
+SERLYN LAWOLO,P348,43,38,22,4435000,2,Pelanggan Loyalitas
+GENTIA,P349,22,0,0,0,1,Pelanggan Pasif
+MAMA ZIV,P350,41,41,22,4725000,2,Pelanggan Loyalitas
